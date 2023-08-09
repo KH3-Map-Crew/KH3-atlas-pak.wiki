@@ -17,7 +17,7 @@ Now that you have created a branch and updated the relevant assets for your map.
 
 Click on the green `New Pull Request` button. Point the `Compare` drop down to your branch.
 
-### TODO: Add image
+![](https://imgur.com/nsLCzKF.png)
 
 Click on the green `Create Pull Request` button.
 
@@ -41,3 +41,6 @@ Now that AtlasPak has been updated to support your map, when you upload your map
   - `UI/Data/WorldIconName`
   - `Load/Tres/**`
   - `Mods/AtlasPak/**`
+
+![](https://imgur.com/D6HfUfV.png)
+![](https://imgur.com/hOpckDi.png)
